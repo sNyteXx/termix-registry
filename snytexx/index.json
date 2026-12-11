@@ -4,7 +4,7 @@
   "name": "sNyteXx Termix Plugins",
   "apiVersion": 1,
   "publicKey": "kMtE8LuWicRQV5UnDM5y0Q+LwV1XY9uRjkkNFHney4g=",
-  "updatedAt": "2026-10-30T15:47:04.169Z",
+  "updatedAt": "2026-12-11T19:53:06.350Z",
   "plugins": [
     {
       "id": "winrm",
@@ -76,6 +76,32 @@
           "releaseNotesUrl": "https://github.com/sNyteXx/termix-plugin-winrm/releases/tag/v0.1.0",
           "notes": "### Added\n\n- WinRM as a connection protocol next to SSH: a switch, port and login in the host editor, a filter in the host list and an entry in Quick Connect\n- A PowerShell terminal tab that keeps one session open, so variables, the current folder and `Get-History` carry over between commands\n- WinRM over HTTP with every message encrypted by NTLM (no `AllowUnencrypted`), or over HTTPS with a trusted CA, your own CA or a pinned certificate fingerprint\n- Local and Active Directory accounts with NTLM, using the host's saved Termix login, a saved credential, or the login typed into Quick Connect\n- Hosts behind jump hosts, through Termix's SSH pipeline\n- Errors, warnings, verbose, debug and `Write-Host` output in PowerShell's colours, formatted by PowerShell at the terminal's width\n- Line editing, command history, multi-line input with `>>` continuation, paste, `cls`, and Ctrl+C to stop a running command\n- Limits for sessions per user and in total, an idle timeout, and a keepalive that notices a lost session",
           "publishedAt": "2026-10-30T15:10:13.000Z"
+        }
+      ],
+      "gated": [
+        {
+          "version": "0.3.0",
+          "api": "2",
+          "url": "https://github.com/sNyteXx/termix-plugin-winrm/releases/download/v0.3.0/winrm-0.3.0.tmxplug",
+          "sha256": "f281219d41ead86f223e9def8fba1aad30a3413b10a329724a2ed145dcf025c1",
+          "signature": "s2CBlB0k4Tc5h4QbVO4uISLSzF4ZVA6nMt58QoYzsc2fOnPWuWhdTNxZcWO/x47f7GFVSA0/lvHvhf49qlnlDw==",
+          "size": 772097,
+          "capabilities": [
+            "credentials:read",
+            "credentials:use",
+            "ssh:connect",
+            "network:serve",
+            "ui:surface",
+            "network:sockets",
+            "hosts:read"
+          ],
+          "engine": {
+            "api": "^2.9",
+            "termix": ">=26.12.0"
+          },
+          "releaseNotesUrl": "https://github.com/sNyteXx/termix-plugin-winrm/releases/tag/v0.3.0",
+          "notes": "### Added\n\n- A session host overview reads Parallels RAS agent and watchdog state, active and inactive sessions, and the FSLogix file version from WinRM hosts tagged `role:rdsh`.\n\n### Changed\n\n- Runs on Termix 26.12.0 and Plugin API 2. The sandbox uses the network sockets capability for WinRM transport and host read access for the overview.",
+          "publishedAt": "2026-12-11T19:48:58.000Z"
         }
       ]
     }
