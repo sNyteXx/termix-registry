@@ -2,9 +2,7 @@
   "$schema": "../../community-submission-schema.json",
   "id": "winrm",
   "repository": "https://github.com/sNyteXx/termix-plugin-winrm",
-  "maintainers": [
-    "sNyteXx"
-  ],
+  "maintainers": ["sNyteXx"],
   "versions": [
     {
       "version": "0.3.0",
