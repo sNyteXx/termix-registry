@@ -1,0 +1,12 @@
+{
+  "$schema": "../../community-submission-schema.json",
+  "id": "windows-ops",
+  "repository": "https://github.com/sNyteXx/termix-plugin-windows-ops",
+  "maintainers": ["sNyteXx"],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "sha256": "219c11857f6761986ee747bc33c686a484fc56f45baee68d86e4743513ef1386"
+    }
+  ]
+}
