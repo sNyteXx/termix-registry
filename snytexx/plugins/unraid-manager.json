@@ -1,0 +1,12 @@
+{
+  "$schema": "../../community-submission-schema.json",
+  "id": "unraid-manager",
+  "repository": "https://github.com/sNyteXx/termix-plugin-unraid",
+  "maintainers": ["sNyteXx"],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "sha256": "bcd86539d0b84b3741c490f119f19a2c8fb8b00272e8a7f461a30fca8e8182c7"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../community-submission-schema.json",
+  "id": "unifi-manager",
+  "repository": "https://github.com/sNyteXx/termix-plugin-unifi",
+  "maintainers": ["sNyteXx"],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "sha256": "99443f8e49ed90d820d7fdd42e26262b0aff2cce5319f8724cb9ef5664f0b9ba"
+    }
+  ]
+}

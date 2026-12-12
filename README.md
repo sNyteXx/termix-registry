@@ -24,9 +24,11 @@ The plugins then show in **Plugins → Browse**, and new versions as updates. No
 
 ## Plugins
 
-| Plugin                                                                       | What it does                                                         |
-| ---------------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| [WinRM PowerShell](https://github.com/sNyteXx/termix-plugin-winrm) (`winrm`) | PowerShell sessions on Windows servers over WinRM, in a terminal tab |
+| Plugin                                                                               | What it does                                                                      |
+| ------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------- |
+| [WinRM PowerShell](https://github.com/sNyteXx/termix-plugin-winrm) (`winrm`)         | PowerShell sessions on Windows servers over WinRM, in a terminal tab              |
+| [Unraid Manager](https://github.com/sNyteXx/termix-plugin-unraid) (`unraid-manager`) | Read cached array, parity, mover, pool, disk and share status over SSH            |
+| [UniFi Manager](https://github.com/sNyteXx/termix-plugin-unifi) (`unifi-manager`)    | View access points, switches, clients and PoE readings on a standalone controller |
 
 The live list is [`snytexx/index.json`](snytexx/index.json), written by the sync workflow.
 
