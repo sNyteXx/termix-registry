@@ -4,7 +4,7 @@
   "name": "sNyteXx Termix Plugins",
   "apiVersion": 1,
   "publicKey": "kMtE8LuWicRQV5UnDM5y0Q+LwV1XY9uRjkkNFHney4g=",
-  "updatedAt": "2026-12-12T11:48:57.659Z",
+  "updatedAt": "2026-12-12T11:57:13.434Z",
   "plugins": [
     {
       "id": "unifi-manager",
@@ -96,6 +96,50 @@
           "releaseNotesUrl": "https://github.com/sNyteXx/termix-plugin-unraid/releases/tag/v0.1.0",
           "notes": "### Added\n\n- On-demand Unraid storage snapshots over a saved SSH connection for administrators.\n- Array, parity, mover, disk, pool and share views in English and German.\n- A read-only status endpoint for integrations.",
           "publishedAt": "2026-12-12T11:44:41.000Z"
+        }
+      ]
+    },
+    {
+      "id": "windows-ops",
+      "name": "Windows Operations",
+      "description": "Inspect Active Directory, RDS, Hyper-V, print and file servers and guide Windows maintenance over WinRM.",
+      "author": "sNyteXx",
+      "category": "Infrastructure",
+      "repository": "https://github.com/sNyteXx/termix-plugin-windows-ops",
+      "icon": "MonitorCog",
+      "features": [
+        "Find accounts, groups, password expiry and locked accounts",
+        "Find users on tagged RDS hosts and inspect FSLogix events",
+        "Review Hyper-V, print jobs, SMB locks and NTFS permissions",
+        "Compare running services before and after maintenance and copy a report"
+      ],
+      "docs": "https://github.com/sNyteXx/termix-plugin-windows-ops/tree/main/docs",
+      "contributes": [
+        "permissions",
+        "settings",
+        "tabs"
+      ],
+      "versions": [],
+      "gated": [
+        {
+          "version": "0.1.0",
+          "api": "2",
+          "url": "https://github.com/sNyteXx/termix-plugin-windows-ops/releases/download/v0.1.0/windows-ops-0.1.0.tmxplug",
+          "sha256": "219c11857f6761986ee747bc33c686a484fc56f45baee68d86e4743513ef1386",
+          "signature": "avWF2SUvFIP7RYWjIpB9r+m7DDPEB0qQzVJzbEghuo2NKHaHw6PPcp3NWSFB6b22GzOCj3aw8rY4cvOg8ahrAg==",
+          "size": 44126,
+          "capabilities": [
+            "network:serve",
+            "ui:surface",
+            "hosts:read"
+          ],
+          "engine": {
+            "api": "^2.9",
+            "termix": ">=26.12.0"
+          },
+          "releaseNotesUrl": "https://github.com/sNyteXx/termix-plugin-windows-ops/releases/tag/v0.1.0",
+          "notes": "### Added\n\n- Active Directory, RDS, Hyper-V, print and file server views through the WinRM service.\n- Maintenance checks with a before and after report. Changes require separate opt-in and interactive confirmation.",
+          "publishedAt": "2026-12-12T11:55:08.000Z"
         }
       ]
     },
