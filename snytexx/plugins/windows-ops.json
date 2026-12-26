@@ -5,6 +5,10 @@
   "maintainers": ["sNyteXx"],
   "versions": [
     {
+      "version": "0.1.1",
+      "sha256": "d95cee5c4b85a83ca3766add881b20c2f42557f6ca342669b1b0ac4a517de90d"
+    },
+    {
       "version": "0.1.0",
       "sha256": "219c11857f6761986ee747bc33c686a484fc56f45baee68d86e4743513ef1386"
     }
