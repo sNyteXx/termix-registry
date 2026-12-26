@@ -4,7 +4,7 @@
   "name": "sNyteXx Termix Plugins",
   "apiVersion": 1,
   "publicKey": "kMtE8LuWicRQV5UnDM5y0Q+LwV1XY9uRjkkNFHney4g=",
-  "updatedAt": "2026-12-12T11:57:13.434Z",
+  "updatedAt": "2026-12-26T16:14:09.305Z",
   "plugins": [
     {
       "id": "unifi-manager",
@@ -28,6 +28,29 @@
       ],
       "versions": [],
       "gated": [
+        {
+          "version": "0.1.1",
+          "api": "2",
+          "url": "https://github.com/sNyteXx/termix-plugin-unifi/releases/download/v0.1.1/unifi-manager-0.1.1.tmxplug",
+          "sha256": "b7c925a87a5601343f6fe12f01962a5cd3b26a968121f8a8fbd86929d998310b",
+          "signature": "938nuJnRlUcz1TblEp/DelCVroHsb50S9ssUzWKcUQm/IipgKJjtSqr/U6n0S7I4Z0AIkZisLGr+FrlUIhyNAg==",
+          "size": 33465,
+          "capabilities": [
+            "users:read",
+            "hosts:read",
+            "credentials:read",
+            "network:sockets",
+            "network:serve",
+            "ui:surface"
+          ],
+          "engine": {
+            "api": "^2.9",
+            "termix": ">=26.12.0"
+          },
+          "releaseNotesUrl": "https://github.com/sNyteXx/termix-plugin-unifi/releases/tag/v0.1.1",
+          "notes": "### Changed\n\n- Summary requests count devices, PoE ports and clients directly, without building detail views or a device name index.",
+          "publishedAt": "2026-12-26T16:08:11.000Z"
+        },
         {
           "version": "0.1.0",
           "api": "2",
@@ -121,6 +144,26 @@
       ],
       "versions": [],
       "gated": [
+        {
+          "version": "0.1.1",
+          "api": "2",
+          "url": "https://github.com/sNyteXx/termix-plugin-windows-ops/releases/download/v0.1.1/windows-ops-0.1.1.tmxplug",
+          "sha256": "d95cee5c4b85a83ca3766add881b20c2f42557f6ca342669b1b0ac4a517de90d",
+          "signature": "siZm7O71PYVwsq34E+NvvBpAOHI+Pq1Vbpd+ddHkayNivXtYxZgGM6CgMsNREa1HXYU7GQQJ+gmm6fw2KpmyCg==",
+          "size": 44446,
+          "capabilities": [
+            "network:serve",
+            "ui:surface",
+            "hosts:read"
+          ],
+          "engine": {
+            "api": "^2.9",
+            "termix": ">=26.12.0"
+          },
+          "releaseNotesUrl": "https://github.com/sNyteXx/termix-plugin-windows-ops/releases/tag/v0.1.1",
+          "notes": "### Changed\n\n- Restored tabs wait until first shown to fetch the catalog. Closing a farm search skips any remaining hosts.",
+          "publishedAt": "2026-12-26T16:08:25.000Z"
+        },
         {
           "version": "0.1.0",
           "api": "2",
@@ -216,6 +259,30 @@
         }
       ],
       "gated": [
+        {
+          "version": "0.3.1",
+          "api": "2",
+          "url": "https://github.com/sNyteXx/termix-plugin-winrm/releases/download/v0.3.1/winrm-0.3.1.tmxplug",
+          "sha256": "b16821877fedafe2305c57830c58feba4ed4c849880f7c426b3a1cd03ccf385a",
+          "signature": "8uKdkvygSUdt9yA6L6UWh4gSq6C8dmeCLiBAQdoNEz+rm+CC4Oo5XzfmrmXayh316iu3RCUG+TXiJ3ewL0gmAQ==",
+          "size": 810560,
+          "capabilities": [
+            "credentials:read",
+            "credentials:use",
+            "ssh:connect",
+            "network:serve",
+            "ui:surface",
+            "network:sockets",
+            "hosts:read"
+          ],
+          "engine": {
+            "api": "^2.9",
+            "termix": ">=26.12.0"
+          },
+          "releaseNotesUrl": "https://github.com/sNyteXx/termix-plugin-winrm/releases/tag/v0.3.1",
+          "notes": "### Fixed\n\n- Closing a tab during connection setup or command completion releases session slots and timers.\n\n### Changed\n\n- Restored terminals and the session host overview wait until first shown. The overview skips retired hosts, and the terminal library initializes only in terminal views.\n- A command postpones the next keepalive until the connection has been quiet for a full interval.",
+          "publishedAt": "2026-12-26T16:09:28.000Z"
+        },
         {
           "version": "0.3.0",
           "api": "2",
